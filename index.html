@@ -73,7 +73,7 @@
         const text = chars;
         ctx.fillStyle = '#fff';
         ctx.fillText(text, i*fontSize, drops[i]);
-        drops[i] += fontSize * 0.5 + Math.random()*fontSize*0.5;
+        drops[i] += fontSize * 0.1 + Math.random()*fontSize*0.1;
         if(drops[i] > H + 100) drops[i] = Math.random()*-50;
       }
       requestAnimationFrame(drawFrame);
